@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Areeba Ilyas | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Areeba<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="canvas-container"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="subtitle">Hello, I'm</span>
+                <h1>Areeba Ilyas</h1>
+                <h3 class="typing-text">I'm a <span class="type-effect"></span></h3>
+                <p>BS IT Student at Punjab University | Web Developer & AI Enthusiast. Building the future with code and
+                    data.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#projects" class="btn btn-secondary">View Work</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/areebailyas4321-lab" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/923145386818" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:areeba@example.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <div class="img-container">
+                    <img src="images/profile.jpg" alt="Areeba Ilyas">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <span class="line"></span>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>I am a passionate Web Developer & AI Enthusiast</h3>
+                    <p>I am currently pursuing my BS in Information Technology (5th Semester) from Punjab University. I
+                        have a strong foundation in web technologies and a growing expertise in Artificial Intelligence.
+                    </p>
+                    <p>My goal is to build a strong career as a web developer and become an independent woman. I love
+                        solving complex problems and creating user-friendly applications.</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span>Name:</span>
+                            <p>Areeba Ilyas</p>
+                        </div>
+                        <div class="info-item">
+                            <span>Institute:</span>
+                            <p>Punjab University</p>
+                        </div>
+                        <div class="info-item">
+                            <span>Semester:</span>
+                            <p>5th</p>
+                        </div>
+                        <div class="info-item">
+                            <span>Email:</span>
+                            <p>areeba@example.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Education</h2>
+                <span class="line"></span>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-logo">
+                            <img src="images/punjab university_logo.jpg" alt="PU Logo">
+                        </div>
+                        <h3 class="title">BS Information Technology</h3>
+                        <span class="place">Punjab University</span>
+                        <span class="date">2021 - Present</span>
+                        <p class="description">Currently in 5th Semester with a CGPA of 3.59.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-logo">
+                            <img src="images/pg_college_logo.jpeg" alt="College Logo">
+                        </div>
+                        <h3 class="title">FSc (Pre-Engineering)</h3>
+                        <span class="place">Postgraduate College Wah Cantt</span>
+                        <span class="date">2019 - 2021</span>
+                        <p class="description">Achieved 87% marks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-logo">
+                            <img src="images/fg_school_logo.png" alt="School Logo">
+                        </div>
+                        <h3 class="title">Matriculation (Science)</h3>
+                        <span class="place">FG Public School No 2 Girls Wah Cantt</span>
+                        <span class="date">2017 - 2019</span>
+                        <p class="description">Achieved 89% marks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Experience</h2>
+                <span class="line"></span>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-logo">
+                            <img src="images/capreg_logo.jpeg" alt="Capregsoft Logo">
+                        </div>
+                        <h3 class="title">Web Development Training</h3>
+                        <span class="place">Capregsoft</span>
+                        <span class="date">1 Month</span>
+                        <p class="description">Intensive training on modern web technologies.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-logo">
+                            <i class="fas fa-certificate" style="font-size: 40px; color: var(--primary-color);"></i>
+                        </div>
+                        <h3 class="title">AI Course</h3>
+                        <span class="place">NAVTTC</span>
+                        <span class="date">Completed</span>
+                        <p class="description">Specialized course in Artificial Intelligence and Machine Learning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Skills</h2>
+                <span class="line"></span>
+            </div>
+            <div class="skills-container">
+                <div class="skills-column">
+                    <h3 class="skills-title">Technical Skills</h3>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>HTML</p>
+                            <p>95%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="html"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>CSS</p>
+                            <p>90%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="css"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>JavaScript</p>
+                            <p>85%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="js"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>React.js</p>
+                            <p>80%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="react"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>PHP & MySQL</p>
+                            <p>75%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="php"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-column">
+                    <h3 class="skills-title">Professional Skills</h3>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Communication</p>
+                            <p>90%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="comm"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Teamwork</p>
+                            <p>85%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="team"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Problem Solving</p>
+                            <p>95%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="problem"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Creativity</p>
+                            <p>85%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="create"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Projects</h2>
+                <span class="line"></span>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/project image/dashboard.jpg" alt="Ecommerce Dashboard">
+                    </div>
+                    <div class="project-info">
+                        <h3>Ecommerce Dashboard</h3>
+                        <p>A comprehensive dashboard for managing ecommerce operations.</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/areebailyas4321-lab/ECOMMERCE_DASHBOARD" target="_blank"
+                                class="btn btn-secondary btn-project">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="https://areebailyas4321-lab.github.io/ECOMMERCE_DASHBOARD/" target="_blank"
+                                class="btn btn-primary btn-project">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/project image/college interface.jpg" alt="College Interface Website">
+                    </div>
+                    <div class="project-info">
+                        <h3>College Interface Website</h3>
+                        <p>A user-friendly interface for college management and information.</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/areebailyas4321-lab/college_interface_website" target="_blank"
+                                class="btn btn-secondary btn-project">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="https://areebailyas4321-lab.github.io/college_interface_website/" target="_blank"
+                                class="btn btn-primary btn-project">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/project image/malware detection system.jpeg" alt="Malware Classification">
+                    </div>
+                    <div class="project-info">
+                        <h3>Malware Classification</h3>
+                        <p>AI-based system to classify and detect malware files.</p>
+                        <div class="project-buttons">
+                            <a href="https://github.com/areebailyas4321-lab" target="_blank"
+                                class="btn btn-secondary btn-project">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                            <a href="https://github.com/areebailyas4321-lab" target="_blank"
+                                class="btn btn-primary btn-project">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+                <span class="line"></span>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div class="text">
+                            <h3>Phone</h3>
+                            <p>03145386818</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="text">
+                            <h3>Email</h3>
+                            <p>areeba@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="text">
+                            <h3>Location</h3>
+                            <p>Wah Cantt, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.123456789!2d74.3050!3d31.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391904b0c0b0b0b%3A0x123456789abcdef!2sWah%20Cantt%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000"
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Areeba Ilyas. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
